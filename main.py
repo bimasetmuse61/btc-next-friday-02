@@ -40,9 +40,9 @@ def entry_line() -> str:
     # room) yet below the round-number supply overhead.
     assert SPOT_DEC_13 < price < 50_000
     line = (
-        f"BTC ${price:,} on Friday, Dec 18: extreme fear and flushed "
-        "long liquidations left shorts crowded, so short covering "
-        "carries the reclaim higher into the weekend."
+        f"BTC ${price:,} on Friday, Dec 18: after $10B+ of Q4 long "
+        "liquidations flushed and Fear & Greed hit 7, crowded shorts "
+        "cover into the reclaim."
     )
     return line
 
